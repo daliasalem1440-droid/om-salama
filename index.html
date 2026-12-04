@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معًا نبدع – اليوم العالمي للإعاقة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: دافئ ومرح وبسيط، يناسب طالبات التربية الفكرية ومعلماتهن
+   IDEA: كرّاسة رسم مدرسية على طاولة الحديقة — بطاقات كأوراق رسم
+   PICTURE: صورتا الطالبات وهنّ يرسمن، كبيرتان في الواجهة والقصة
+   COLOUR and TYPE: بنفسجي الجاكرندا، وردي الكركديه، أصفر الشمس — Baloo Bhaijaan 2 + Tajawal
+   LAYOUT: واجهة بصورة كاملة، ثم أقسام بعرض الشاشة، قصة بمشاهد، مسابقة وشهادة */
+:root{color-scheme:light;--bg:#fdfbff;--ink:#3a2a4a;--mut:#7a6a88;--pur:#8b5cc9;--pur2:#f4edfd;--pink:#ec6f9d;--pink2:#fff0f5;--sun:#ffd766;--card:#ffffff;--line:#efe6f8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Tajawal,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo Bhaijaan 2",Tajawal,sans-serif;line-height:1.15;margin:0 0 .4em;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,42px);color:var(--pur)}h3{font-size:21px}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1180px;margin:auto}
+.lead{color:var(--mut);max-width:62ch;margin:0 0 24px}
+button,.btn{font:700 17px Tajawal,sans-serif;min-height:46px;padding:10px 22px;border-radius:999px;border:0;cursor:pointer;background:var(--pur);color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(circle at 30% 20%,#fde7f0 0,transparent 45%),radial-gradient(circle at 75% 80%,#fff3c9 0,transparent 40%),#f6effe;color:#3a2a4a;transition:opacity .6s,visibility .6s}
+.intro.out{opacity:0;visibility:hidden}
+.intro .box{max-width:560px}
+.intro .heart{width:clamp(110px,22vw,150px);margin:0 auto 10px;animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.intro .sc{font-weight:700;color:#8b5cc9;font-size:18px}
+.intro .sc span{display:block;font-weight:500;color:#7a6a88;font-size:16px}
+.intro h1{font-size:clamp(30px,6vw,50px);margin:12px 0 6px;color:#3a2a4a}
+.intro .tag{font:800 clamp(20px,3.4vw,26px) "Baloo Bhaijaan 2",sans-serif;color:#ec6f9d;margin:0 0 18px}
+.intro .who{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:24px;font-size:15px}
+.intro .who div{background:#fff;border-radius:16px;padding:8px 16px;border:2px solid #efe6f8}
+.intro .who b{display:block;color:#8b5cc9;font-size:17px}
+.intro button{font-size:20px;padding:14px 36px;background:#ec6f9d;box-shadow:0 10px 24px -10px #ec6f9d}
+.intro .bub{position:absolute;border-radius:50%;opacity:.55;animation:fl 7s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-18px)}}
+</style>
+<div class="intro" id="intro" role="dialog" aria-label="شاشة الدخول">
+  <span class="bub" style="width:70px;height:70px;background:#c4a2ee;top:12%;right:10%"></span>
+  <span class="bub" style="width:44px;height:44px;background:#ffd766;bottom:16%;right:18%;animation-delay:1s"></span>
+  <span class="bub" style="width:56px;height:56px;background:#ff9fc0;top:20%;left:12%;animation-delay:2s"></span>
+  <span class="bub" style="width:34px;height:34px;background:#a8e0c8;bottom:22%;left:16%;animation-delay:3s"></span>
+  <div class="box">
+    <svg class="heart" viewBox="0 0 120 110" aria-hidden="true"><path d="M60 104S6 72 6 36A26 26 0 0 1 60 22a26 26 0 0 1 54 14c0 36-54 68-54 68z" fill="#c4a2ee"/><path d="M60 92S18 66 18 38a16 16 0 0 1 30-7" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/><circle cx="45" cy="52" r="9" fill="#fff"/><circle cx="75" cy="52" r="9" fill="#fff"/><path d="M38 70c8 12 36 12 44 0" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/></svg>
+    <div class="sc">ابتدائية أم سلمة<span>برنامج التربية الفكرية</span></div>
+    <h1>اليوم العالمي للأشخاص ذوي الإعاقة</h1>
+    <p class="tag">كلنا قادرون… معًا نبدع</p>
+    <div class="who"><div>الموجهة الطلابية<b>فاطمة غزواني</b></div><div>مديرة المدرسة<b>صالحة غزواني</b></div></div>
+    <button id="enter">ادخلوا إلى البرنامج 💜</button>
+  </div>
+</div>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;padding:8px max(4vw,14px);flex-wrap:wrap}
+.logo{font:800 19px "Baloo Bhaijaan 2",sans-serif;color:var(--pur);text-decoration:none;display:flex;align-items:center;gap:8px}
+.nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+.nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;padding:8px 12px;border-radius:999px}
+.nav a:hover{background:var(--pur2)}
+@media(max-width:700px){.top .wrap{gap:4px}.nav{flex-basis:100%}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#home"><svg width="28" height="28" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#8b5cc9"/><path d="M20 30s-9-5.5-9-11.5A5 5 0 0 1 20 16a5 5 0 0 1 9 2.5C29 24.5 20 30 20 30z" fill="#ff7aa8"/></svg>معًا نبدع</a>
+  <nav class="nav" aria-label="أقسام البرنامج">
+    <a href="#about">ما الإعاقة؟</a><a href="#facts">حقائق اليوم</a><a href="#ksa">جهود المملكة</a><a href="#school">مدرستنا للجميع</a><a href="#story">القصة</a><a href="#game">لعبة التصنيف</a><a href="#quiz">المسابقة</a>
+  </nav>
+</div></header>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--pur2),var(--bg));padding:clamp(28px,5vw,64px) max(5vw,16px)}
+.hero .grid{max-width:1180px;margin:auto;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(20px,4vw,48px);align-items:center}
+@media(max-width:820px){.hero .grid{grid-template-columns:1fr}}
+.hero figure{margin:0;border-radius:30px;overflow:hidden;border:8px solid #fff;box-shadow:0 20px 44px -22px rgba(120,70,180,.45);transform:rotate(-1.5deg)}
+.hero figure img{display:block;width:100%;height:auto}
+.school{display:inline-flex;flex-wrap:wrap;gap:6px 12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:8px 16px;font-weight:700;color:var(--pur);margin-bottom:14px}
+.school span{font-weight:500;color:var(--mut)}
+.hero h1{font-size:clamp(34px,5.4vw,58px);margin:0 0 10px;color:var(--ink)}
+.hero p{font-size:clamp(17px,2vw,21px);max-width:44ch;margin:0 0 20px;color:var(--mut)}
+.hero .date{display:inline-block;background:var(--sun);color:#3a2a4a;font-weight:800;border-radius:12px;padding:2px 12px;margin-bottom:10px}
+.staff{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.staff div{background:var(--card);border:2px solid var(--line);color:var(--ink);border-radius:16px;padding:8px 16px;font-size:15px}
+.staff b{display:block;font-size:17px;color:var(--pur)}
+.btn.alt{background:var(--pink)}
+</style>
+<section class="hero" id="home"><div class="grid">
+  <div class="in">
+    <div class="school">ابتدائية أم سلمة <span>| برنامج التربية الفكرية</span></div><br>
+    <span class="date">٣ ديسمبر</span>
+    <h1>اليوم العالمي للأشخاص ذوي الإعاقة</h1>
+    <p>كلنا قادرون، ومعًا نبدع. من حقنا جميعًا أن نتعلّم ونلعب ونشارك.</p>
+    <a class="btn alt" href="#story">ابدأ القصة التفاعلية</a>
+    <div class="staff">
+      <div>الموجهة الطلابية<b>فاطمة غزواني</b></div>
+      <div>مديرة المدرسة<b>صالحة غزواني</b></div>
+    </div>
+  </div>
+  <figure><img src="garden.jpg" alt="سلمى على كرسيها المتحرك ترسم مع صديقيها لوحة كبيرة عن جازان في حديقة المدرسة"></figure>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,48px);align-items:center}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.ex{background:var(--pur2);border-radius:24px;padding:22px 24px;border:2px dashed color-mix(in srgb,var(--pur) 40%,transparent)}
+.ex p{margin:0 0 10px}.ex p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}
+.chips span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:500}
+.src{font-size:14px;color:var(--mut)}.src a{color:var(--pur)}
+</style>
+<section class="band" id="about"><div class="wrap two">
+  <div>
+    <h2>ما الإعاقة؟</h2>
+    <p class="lead">الإعاقة حالة طويلة قد تؤثر في الحركة أو السمع أو البصر أو التعلّم والتفكير. وتصبح المشاركة أصعب حين يكون المكان أو الطريقة غير مناسبة للجميع.</p>
+    <div class="chips"><span>الحركة</span><span>السمع</span><span>البصر</span><span>التعلّم والتفكير</span><span>التواصل</span></div>
+    <p class="src">كل واحد منّا مختلف، ولكل واحد طريقته في التعلّم والإبداع.</p>
+  </div>
+  <div class="ex">
+    <p><b>مثال:</b> طالب على كرسي متحرك يريد الذهاب إلى المكتبة، لكن الطريق درج فقط.</p>
+    <p><b>الحل:</b> منحدر مناسب يوصله إلى المكتبة مع زملائه.</p>
+    <p><b>الفكرة:</b> المشكلة في الدرج، والحل في تهيئة المكان.</p>
+  </div>
+</div></section>
+
+<style>
+.facts{background:var(--pur2)}
+.fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:760px){.fgrid{grid-template-columns:1fr}}
+.fact{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:22px}
+.fact strong{display:block;font:800 clamp(30px,4vw,40px)/1.1 "Baloo Bhaijaan 2",sans-serif;color:var(--pink);margin-bottom:8px}
+</style>
+<section class="band facts" id="facts"><div class="wrap">
+  <h2>حقائق عن هذا اليوم</h2>
+  <p class="lead">يوم عالمي يذكّرنا بحق كل إنسان في المشاركة الكاملة في المدرسة والمجتمع.</p>
+  <div class="fgrid">
+    <div class="fact"><strong>٣ ديسمبر</strong>يُحتفل به كل عام في جميع أنحاء العالم.</div>
+    <div class="fact"><strong>١٩٩٢م</strong>أعلنته الجمعية العامة للأمم المتحدة يومًا عالميًا.</div>
+    <div class="fact"><strong>١ من كل ٦</strong>تقدّر منظمة الصحة العالمية أن نحو ١٫٣ مليار شخص (قرابة ١٦٪ من سكان العالم) يعيشون مع إعاقة.</div>
+  </div>
+  <p class="src" style="margin-top:18px">المصادر: <a href="https://www.un.org/ar/observances/day-of-persons-with-disabilities">الأمم المتحدة</a> · <a href="https://www.who.int/ar/news-room/fact-sheets/detail/disability-and-health">منظمة الصحة العالمية</a></p>
+</div></section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}}
+.tap{all:unset;box-sizing:border-box;cursor:pointer;background:var(--card);border:2px solid var(--line);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:6px;transition:border-color .2s,transform .2s}
+.tap:hover{transform:translateY(-3px);border-color:var(--pink)}
+.tap:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.tap .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--pink2);color:var(--pink);font:800 22px "Baloo Bhaijaan 2",sans-serif}
+.tap h3{margin:4px 0 0;color:var(--ink)}
+.tap .more{color:var(--mut);font-size:16px;display:none}
+.tap[aria-expanded=true]{border-color:var(--pur);background:var(--pur2)}
+.tap[aria-expanded=true] .more{display:block}
+.tap .hint{font-size:14px;color:var(--pur);font-weight:700}
+.tap[aria-expanded=true] .hint{display:none}
+</style>
+<section class="band" id="ksa"><div class="wrap">
+  <h2>جهود المملكة للأشخاص ذوي الإعاقة</h2>
+  <p class="lead">اضغط على البطاقة لقراءة التفاصيل.</p>
+  <div class="cards" id="ksaCards"></div>
+</div></section>
+
+<section class="band" id="school" style="background:var(--pink2)"><div class="wrap">
+  <h2 style="color:var(--pink)">كيف نجعل مدرستنا للجميع؟</h2>
+  <p class="lead">أفكار صغيرة نطبّقها كل يوم في ابتدائية أم سلمة. اضغط على كل بطاقة.</p>
+  <div class="cards" id="schoolCards"></div>
+</div></section>
+
+<style>
+.story{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(18px,3vw,40px);align-items:stretch}
+@media(max-width:820px){.story{grid-template-columns:1fr}}
+.frame{margin:0;border-radius:28px;overflow:hidden;background:var(--card);border:6px solid #fff;box-shadow:0 18px 40px -22px rgba(120,70,180,.45);align-self:start}
+.frame img{display:block;width:100%;height:clamp(260px,42vw,460px);object-fit:cover;transition:opacity .35s}
+.frame .cap{background:var(--pur2);color:var(--ink);padding:10px 16px;font-size:15px;font-weight:700;text-align:center}
+.panel{background:var(--card);border:2px solid var(--line);border-radius:28px;padding:clamp(20px,3vw,30px);display:flex;flex-direction:column}
+.dots{display:flex;gap:6px;margin-bottom:12px}
+.dots i{width:28px;height:8px;border-radius:9px;background:var(--line)}.dots i.on{background:var(--pink)}
+.scn{font-size:14px;font-weight:700;color:var(--pink)}
+.panel p{margin:0 0 14px;font-size:18px}
+.choice{display:grid;gap:8px;margin:4px 0 14px}
+.choice button{background:var(--pur2);color:var(--ink);border:2px solid transparent;justify-content:flex-start;text-align:start;border-radius:16px;font-weight:500}
+.choice button.ok{border-color:#2e9b62;background:#e3f6ec}
+.choice button.no{border-color:var(--pink);background:var(--pink2)}
+.fb{font-weight:700;margin:0 0 12px;min-height:1.6em}
+.ctrl{display:flex;gap:10px;margin-top:auto;flex-wrap:wrap}
+.ctrl .ghost{background:transparent;color:var(--pur);border:2px solid var(--pur)}
+.ctrl button:disabled{opacity:.4;cursor:default}
+.cast{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.cast span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
+.cast b{color:var(--pur)}
+</style>
+<section class="band" id="story"><div class="wrap">
+  <h2>قصة سلمى ولوحة جازان</h2>
+  <div class="cast"><span><b>سلمى</b> تحب الرسم وتستخدم كرسيًا متحركًا</span><span><b>وليد</b> صديقها المبدع</span><span><b>يوسف</b> صديقها الذي يحب رسم البحر</span><span><b>المعلمة نورة</b></span></div>
+  <div class="story">
+    <figure class="frame"><img id="sImg" src="garden.jpg" alt="سلمى ووليد ويوسف في حديقة المدرسة"><figcaption class="cap" id="sCap">سلمى ووليد ويوسف في حديقة المدرسة</figcaption></figure>
+    <div class="panel" aria-live="polite">
+      <div class="dots" id="sDots"></div>
+      <div class="scn" id="sNum"></div>
+      <h3 id="sTitle"></h3>
+      <p id="sText"></p>
+      <div class="choice" id="sChoice"></div>
+      <p class="fb" id="sFb"></p>
+      <div class="ctrl"><button class="ghost" id="sPrev">السابق</button><button id="sNext">المشهد التالي</button></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.gamebox{background:var(--card);border:2px solid var(--line);border-radius:28px;padding:clamp(18px,3vw,30px)}
+.gcard{font:800 clamp(20px,3vw,26px)/1.4 "Baloo Bhaijaan 2",sans-serif;text-align:center;background:var(--pur2);border-radius:20px;padding:26px 18px;margin-bottom:16px;min-height:120px;display:grid;place-items:center}
+.gbtns{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gbtns button{min-height:64px;font-size:19px;justify-content:center;border-radius:20px}
+.gbtns .y{background:#2e9b62}.gbtns .n{background:var(--pink)}
+.gstat{display:flex;justify-content:space-between;margin-top:14px;color:var(--mut);font-weight:700;flex-wrap:wrap;gap:8px}
+</style>
+<section class="band" id="game" style="background:var(--pur2)"><div class="wrap two">
+  <div>
+    <h2>لعبة: تصرّف لطيف أم لا؟</h2>
+    <p class="lead">اقرأ الموقف، ثم اختر: هل هذا تصرّف يجعل مدرستنا للجميع؟</p>
+    <p class="src">مناسبة للعرض على السبورة الذكية، والإجابة جماعية مع الطلاب والطالبات.</p>
+  </div>
+  <div class="gamebox">
+    <div class="gcard" id="gCard"></div>
+    <p class="fb" id="gFb" style="text-align:center"></p>
+    <div class="gbtns"><button class="y" data-a="1">👍 تصرّف لطيف</button><button class="n" data-a="0">✋ ليس لطيفًا</button></div>
+    <div class="gstat"><span id="gCount"></span><span id="gScore"></span></div>
+  </div>
+</div></section>
+
+<style>
+.qwrap{max-width:760px;margin:auto}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+@media(max-width:560px){.form{grid-template-columns:1fr}}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+input,select{font:16px Tajawal,sans-serif;min-height:48px;padding:8px 14px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.qbox{background:var(--card);border:2px solid var(--line);border-radius:28px;padding:clamp(18px,3vw,30px)}
+.qbar{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:16px}.qbar i{display:block;height:100%;background:var(--pink);transition:width .3s}
+.hide{display:none!important}
+.cert{position:relative;background:#fffdfb;color:#3a2a4a;border:10px solid #8b5cc9;outline:3px solid #ffd766;outline-offset:-20px;border-radius:12px;padding:clamp(26px,5vw,50px) clamp(18px,4vw,44px);text-align:center;margin-top:20px}
+.cert h3{font-size:clamp(26px,4vw,36px);color:#8b5cc9;margin-bottom:6px}
+.cert .nm{font:800 clamp(28px,5vw,44px) "Baloo Bhaijaan 2",sans-serif;color:#e2457f;margin:8px 0}
+.cert .sig{display:flex;justify-content:space-between;gap:16px;margin-top:28px;font-size:15px;flex-wrap:wrap}
+.cert .sig b{display:block;font-size:17px;color:#8b5cc9}
+.cert small{color:#6d5a7a}
+</style>
+<section class="band" id="quiz"><div class="qwrap">
+  <h2>اختبر معلوماتك</h2>
+  <p class="lead">اكتب اسمك واختر صفتك، ثم أجب عن الأسئلة لتحصل على شهادة المشاركة.</p>
+  <div class="qbox">
+    <form id="reg">
+      <div class="form">
+        <label>الاسم<input id="qName" required autocomplete="name" placeholder="اكتب اسمك"></label>
+        <label>الصفة<select id="qRole"><option>طالب</option><option>طالبة</option><option>معلمة</option><option>ولي أمر</option><option>مديرة</option><option>وكيلة</option><option>موجهة طلابية</option><option>أخرى</option></select></label>
+        <label id="gWrap">الصف<select id="qGrade"><option value="">اختر الصف</option><option>الأول</option><option>الثاني</option><option>الثالث</option><option>الرابع</option><option>الخامس</option><option>السادس</option></select></label>
+        <label id="sWrap">الفصل<select id="qSec"><option value="">اختر الصف أولًا</option></select></label>
+      </div>
+      <button type="submit">ابدأ المسابقة</button>
+      <p class="src" style="margin:10px 0 0">يُحفظ الاسم والصفة والصف والدرجة في سجل الموجهة الطلابية.</p>
+    </form>
+    <div id="qArea" class="hide">
+      <div class="qbar"><i id="qBar"></i></div>
+      <div class="scn" id="qNum"></div>
+      <h3 id="qText"></h3>
+      <div class="choice" id="qOpts"></div>
+      <p class="fb" id="qFb"></p>
+      <div class="ctrl"><button id="qNext" disabled>التالي</button></div>
+    </div>
+  </div>
+  <div id="cert" class="cert hide" aria-live="polite">
+    <small>ابتدائية أم سلمة · برنامج التربية الفكرية</small>
+    <h3>شهادة مشاركة</h3>
+    <div>تُمنح هذه الشهادة إلى</div>
+    <div class="nm" id="cName"></div>
+    <div id="cBody"></div>
+    <div class="sig"><div>الموجهة الطلابية<b>فاطمة غزواني</b></div><div>مديرة المدرسة<b>صالحة غزواني</b></div></div>
+  </div>
+  <div class="ctrl hide" id="cCtrl" style="margin-top:14px"><button id="again" class="ghost" style="background:transparent;color:var(--pur);border:2px solid var(--pur)">إعادة المسابقة</button><span class="src" style="align-self:center">لحفظ الشهادة: التقط صورة للشاشة.</span></div>
+</div></section>
+
+<style>
+.admin{background:var(--pur2)}
+.lock{background:var(--card);border:2px dashed var(--line);border-radius:24px;padding:24px;text-align:center;color:var(--mut)}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+@media(max-width:760px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tile{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:14px 16px}
+.tile b{display:block;font:800 clamp(26px,4vw,36px)/1.1 "Baloo Bhaijaan 2",sans-serif;color:var(--pur)}
+.tile span{font-size:14px;color:var(--mut)}
+.pans{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+@media(max-width:760px){.pans{grid-template-columns:1fr}}
+.pan{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:16px}
+.pan h3{font-size:18px;margin-bottom:10px}
+.row{display:grid;grid-template-columns:minmax(0,9em) 1fr 3.2em;gap:8px;align-items:center;font-size:15px;margin:6px 0}
+.row .bar{height:14px;background:var(--line);border-radius:9px;overflow:hidden}.row .bar i{display:block;height:100%;background:var(--pink);border-radius:9px}
+.row .v{text-align:left;font-weight:700;white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:center}
+.tools input,.tools select{flex:1 1 160px}
+.tools button{min-height:44px}
+.tbl{background:var(--card);border:2px solid var(--line);border-radius:20px;overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:start}
+th{background:var(--pur2);font-weight:700}
+td.n{text-align:left;white-space:nowrap}
+.note{font-size:14px;color:var(--mut);margin:8px 0 0}
+.confirm{display:inline-flex;gap:8px;align-items:center;background:var(--pink2);border-radius:999px;padding:4px 6px 4px 14px}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:7em}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-6.5em;color:var(--mut);font-size:13px}.stack td.n{text-align:start}}
+</style>
+<section class="band admin hide" id="admin"><div class="wrap">
+  <h2>لوحة الاستجابات</h2>
+  <p class="lead">نتائج المشاركين في المسابقة، تتحدّث مباشرة كلما أنهى أحدهم المسابقة. مخصّصة للموجهة الطلابية والإدارة.</p>
+  <div id="aLock" class="lock">جارٍ التحقق من الصلاحية…</div>
+  <div id="aBody" class="hide">
+    <div class="tiles">
+      <div class="tile"><b id="tN">0</b><span>عدد المشاركين</span></div>
+      <div class="tile"><b id="tAvg">—</b><span>متوسط الدرجة</span></div>
+      <div class="tile"><b id="tFull">0</b><span>درجة كاملة</span></div>
+      <div class="tile"><b id="tSt">0</b><span>طلاب وطالبات</span></div>
+    </div>
+    <div class="pans">
+      <div class="pan"><h3>المشاركون حسب الصفة</h3><div id="pRole"></div></div>
+      <div class="pan"><h3>نسبة الإجابة الصحيحة لكل سؤال</h3><div id="pQ"></div></div>
+    </div>
+    <div class="tools">
+      <input id="aSearch" type="search" placeholder="ابحث بالاسم">
+      <select id="aRole"><option value="">كل الصفات</option></select>
+      <select id="aCls"><option value="">كل الصفوف</option></select>
+      <button id="aCopy" class="ghost" style="background:transparent;color:var(--pur);border:2px solid var(--pur)">نسخ الجدول</button>
+      <span id="aClrWrap"><button id="aClr" style="background:var(--pink)">مسح السجل</button></span>
+    </div>
+    <div class="tbl"><table class="stack"><thead><tr><th>الاسم</th><th>الصفة</th><th>الصف</th><th>الدرجة</th><th>الوقت</th></tr></thead><tbody id="aRows"></tbody></table></div>
+    <p class="note" id="aNote"></p>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--pur2);color:var(--ink);text-align:center;border-top:2px solid var(--line)}
+footer h3{color:var(--pur);font-size:24px}
+footer .sig{display:flex;justify-content:center;gap:12px 40px;flex-wrap:wrap;margin:14px 0}
+footer .sig b{color:var(--pink);display:block}
+footer small{opacity:.75}
+</style>
+<footer class="band">
+  <h3>ابتدائية أم سلمة · برنامج التربية الفكرية</h3>
+  <p style="margin:0">كلنا قادرون… معًا نبدع 💜</p>
+  <div class="sig"><div>الموجهة الطلابية<b>فاطمة غزواني</b></div><div>مديرة المدرسة<b>صالحة غزواني</b></div></div>
+  <small>برنامج تفاعلي بمناسبة اليوم العالمي للأشخاص ذوي الإعاقة · ٣ ديسمبر</small>
+  <div><button id="admOpen" style="background:none;color:var(--mut);font-size:13px;font-weight:500;min-height:44px;padding:6px 12px">دخول المسؤول</button></div>
+</footer>
+<style>
+.pw{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:20px;background:rgba(80,50,110,.25);backdrop-filter:blur(4px)}
+.pw form{background:#fff;border-radius:24px;padding:24px;width:min(360px,100%);display:grid;gap:12px;box-shadow:0 20px 50px -20px rgba(80,50,110,.5)}
+.pw h3{margin:0;color:var(--pur)}.pw .err{color:var(--pink);font-weight:700;min-height:1.4em;margin:0;font-size:15px}
+.pw .acts{display:flex;gap:8px}
+</style>
+<div class="pw hide" id="pw"><form id="pwForm">
+  <h3>دخول المسؤول</h3>
+  <label>كلمة المرور<input id="pwIn" type="password" autocomplete="current-password" required></label>
+  <p class="err" id="pwErr"></p>
+  <div class="acts"><button type="submit">دخول</button><button type="button" id="pwX" style="background:var(--pur2);color:var(--ink)">إلغاء</button></div>
+</form></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+$('enter').onclick=()=>{$('intro').classList.add('out');document.body.style.overflow='';$('home').scrollIntoView()};document.body.style.overflow='hidden';$('enter').focus();
+const ksa=[
+ ["١","نظام يحمي الحقوق","صدر نظام حقوق الأشخاص ذوي الإعاقة ليضمن حقهم في التعليم والعمل والصحة والمشاركة في المجتمع."],
+ ["٢","هيئة ترعى وتنسّق","هيئة رعاية الأشخاص ذوي الإعاقة تتابع الخدمات وتنسّق بين الجهات لتصل إلى مستحقيها."],
+ ["٣","التربية الخاصة والدمج","برامج في المدارس مثل برنامج التربية الفكرية تساعد كل طالب وطالبة على التعلّم مع زملائهم."],
+ ["٤","التدخل المبكر","دعم الأطفال في سن مبكرة يساعدهم على النمو والتعلّم بأفضل طريقة."],
+ ["٥","إمكانية الوصول","منحدرات ومواقف ومداخل مناسبة في الأماكن العامة والمدارس ليصل الجميع بسهولة."],
+ ["٦","الصحة والتأهيل","خدمات علاج طبيعي وتأهيل وأجهزة مساعدة تدعم الاستقلالية وجودة الحياة."]];
+const school=[
+ ["✓","المساعدة تبدأ بسؤال","نسأل: «هل تحتاج مساعدة؟» ونحترم إجابة صديقنا."],
+ ["✓","ممرات فارغة","نُبقي الممرات خالية ونرتّب الطاولات ليمرّ الكرسي المتحرك بسهولة."],
+ ["✓","كلنا نلعب","ندعو الجميع للعب، ونغيّر قواعد اللعبة قليلًا حتى يشارك الكل."],
+ ["✓","كلام لطيف","نستخدم كلمات طيبة، ولا نسخر من أحد أبدًا."],
+ ["✓","وقت كافٍ","نصبر على أصدقائنا ونعطيهم وقتهم ليجيبوا أو يُنهوا عملهم."],
+ ["✓","نحتفل بالمواهب","لكل واحد منّا موهبة: الرسم، الإنشاد، الترتيب… ونفرح بها معًا."]];
+const card=([i,t,d])=>`<button class="tap" aria-expanded="false"><span class="ic">${i}</span><h3>${t}</h3><span class="hint">اضغط للقراءة</span><span class="more">${d}</span></button>`;
+$('ksaCards').innerHTML=ksa.map(card).join('');
+$('schoolCards').innerHTML=school.map(card).join('');
+document.querySelectorAll('.tap').forEach(b=>b.addEventListener('click',()=>b.setAttribute('aria-expanded',b.getAttribute('aria-expanded')!=='true')));
+
+/* القصة */
+const S=[
+ {img:"garden.jpg",pos:"center 40%",cap:"سلمى ووليد ويوسف في حديقة المدرسة",t:"صباح يوم مميز",x:"في يوم ٣ ديسمبر، قالت المعلمة نورة: «اليوم سنرسم لوحة كبيرة عن منطقتنا جازان في حديقة المدرسة!» ابتسمت سلمى؛ فهي تحب الرسم كثيرًا."},
+ {img:"garden.jpg",pos:"20% 60%",cap:"سلمى تقترب من الطاولة بكرسيها",t:"الألوان بعيدة!",x:"وصلت سلمى إلى الطاولة، لكن علب الألوان كانت في الطرف الآخر. رآها يوسف. ماذا يفعل يوسف؟",q:[["يسأل: «هل تحبين أن أقرّب لكِ الألوان؟»",1,"أحسنت! المساعدة تبدأ بسؤال. قالت سلمى: «نعم، شكرًا يا يوسف!»"],["يدفع كرسيها بسرعة دون أن يسألها",0,"لا، يجب أن نسأل أولًا ونحترم رأي صديقتنا."]]},
+ {img:"garden.jpg",pos:"65% 75%",cap:"زهور الكركديه والقلعة والبحر",t:"كل واحد يرسم ما يحب",x:"رسمت سلمى زهور الكركديه الوردية، ورسم يوسف البحر والقلعة، وكتب وليد: «كلنا قادرون… معًا نبدع». صارت اللوحة جميلة جدًا!"},
+ {img:"painting.jpg",pos:"center 30%",cap:"سلمى تعرض لوحتها على وليد ويوسف",t:"لوحة سلمى",x:"في حصة الفنون رسمت سلمى لوحة حديقة فيها أشجار بنفسجية. نظر وليد إليها بإعجاب. ماذا يقول وليد؟",q:[["«لوحتكِ رائعة يا سلمى! علّميني كيف رسمتِ الأشجار»",1,"جميل! الكلمة الطيبة تجعل صديقتنا سعيدة وواثقة."],["«أنتِ لا تستطيعين الرسم مثلنا»",0,"لا، هذا كلام يجرح. سلمى فنانة موهوبة!"]]},
+ {img:"painting.jpg",pos:"center 70%",cap:"ألوان سلمى على لوحة الألوان",t:"معًا نبدع",x:"علّقت المعلمة نورة اللوحتين في ممر المدرسة. قالت سلمى: «أنا سعيدة لأنني شاركت مع أصدقائي». <b>الدرس:</b> كلنا مختلفون، وكلنا قادرون، وحين نساعد بعضنا بلطف نصنع شيئًا جميلًا."}];
+let si=0;
+$('sDots').innerHTML=S.map(()=>'<i></i>').join('');
+const drawS=()=>{const s=S[si],im=$('sImg');
+ im.src=s.img;im.style.objectPosition=s.pos;im.alt=s.cap;
+ $('sCap').textContent=s.cap;$('sNum').textContent=`المشهد ${si+1} من ${S.length}`;$('sTitle').textContent=s.t;$('sText').innerHTML=s.x;$('sFb').textContent='';
+ [...$('sDots').children].forEach((d,i)=>d.classList.toggle('on',i<=si));
+ $('sChoice').innerHTML=(s.q||[]).map((o,i)=>`<button data-i="${i}">${o[0]}</button>`).join('');
+ $('sPrev').disabled=si===0;$('sNext').textContent=si===S.length-1?'من البداية':'المشهد التالي';};
+$('sChoice').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const o=S[si].q[b.dataset.i];
+ [...$('sChoice').children].forEach(x=>x.classList.remove('ok','no'));b.classList.add(o[1]?'ok':'no');$('sFb').textContent=o[2];});
+$('sNext').onclick=()=>{si=si===S.length-1?0:si+1;drawS()};
+$('sPrev').onclick=()=>{if(si>0){si--;drawS()}};
+drawS();
+
+/* اللعبة */
+const G=[["أدعو صديقي على الكرسي المتحرك ليلعب معنا",1],["أضع حقيبتي في وسط الممر",0],["أسأل زميلي قبل أن أساعده",1],["أضحك على طريقة كلام زميلي",0],["أعطي صديقتي وقتًا لتنهي إجابتها",1],["أقول لزميلي: لا تلعب معنا، أنت بطيء",0],["أمدح رسمة صديقتي",1],["أساعد في ترتيب الطاولات ليمرّ الجميع",1]];
+let gi=0,gs=0,gl=false;
+const drawG=()=>{if(gi>=G.length){$('gCard').textContent=`انتهت اللعبة! نتيجتك ${gs} من ${G.length} 🌟`;$('gFb').textContent='';$('gCount').textContent='اضغط أي زر لإعادة اللعب';$('gScore').textContent='';return}
+ $('gCard').textContent=G[gi][0];$('gCount').textContent=`الموقف ${gi+1} من ${G.length}`;$('gScore').textContent=`النقاط: ${gs}`;};
+document.querySelectorAll('.gbtns button').forEach(b=>b.onclick=()=>{
+ if(gi>=G.length){gi=0;gs=0;$('gFb').textContent='';drawG();return}
+ if(gl)return;gl=true;const ok=+b.dataset.a===G[gi][1];if(ok)gs++;
+ $('gFb').textContent=ok?'إجابة صحيحة! 🎉':(G[gi][1]?'هذا تصرّف لطيف فعلًا 💜':'هذا ليس لطيفًا، لنتجنّبه.');
+ setTimeout(()=>{gi++;gl=false;$('gFb').textContent='';drawG()},1300);});
+drawG();
+
+/* المسابقة */
+const Q=[["متى نحتفل باليوم العالمي للأشخاص ذوي الإعاقة؟",["٣ ديسمبر","١ يناير","٢٣ سبتمبر"],0],
+ ["ماذا نفعل قبل أن نساعد صديقنا؟",["نساعده بسرعة","نسأله أولًا","نتركه وحده"],1],
+ ["ما الذي يساعد الكرسي المتحرك على صعود المدرسة؟",["الدرج","المنحدر","الباب المغلق"],1],
+ ["ماذا رسمت سلمى في لوحة جازان؟",["زهور الكركديه","سيارة","طائرة"],0],
+ ["أي عبارة لطيفة؟",["أنت لا تعرف","لوحتك رائعة!","ابتعد عنا"],1],
+ ["ما شعار برنامجنا اليوم؟",["كلنا قادرون… معًا نبدع","كل واحد وحده","الأسرع يفوز"],0]];
+let qi=0,qs=0,who={},ans=[];
+const secs=g=>['الأول','الثاني','الثالث'].includes(g)?['أ','ب','تحفيظ','فكرية']:['أ','ب','فكرية'];
+const syncCls=()=>{const st=/^طالب/.test($('qRole').value);$('gWrap').classList.toggle('hide',!st);$('sWrap').classList.toggle('hide',!st);
+ const g=$('qGrade').value,cur=$('qSec').value;$('qSec').innerHTML=g?'<option value="">اختر الفصل</option>'+secs(g).map(x=>`<option>${x}</option>`).join(''):'<option value="">اختر الصف أولًا</option>';if(g&&secs(g).includes(cur))$('qSec').value=cur};
+$('qRole').addEventListener('change',syncCls);$('qGrade').addEventListener('change',syncCls);syncCls();
+$('reg').addEventListener('submit',e=>{e.preventDefault();const n=$('qName').value.trim();if(!n){$('qName').focus();return}
+ const st=/^طالب/.test($('qRole').value);if(st&&(!$('qGrade').value||!$('qSec').value)){($('qGrade').value?$('qSec'):$('qGrade')).focus();return}
+ who={n,r:$('qRole').value,c:st?$('qGrade').value+' - '+$('qSec').value:''};qi=0;qs=0;ans=[];$('reg').classList.add('hide');$('qArea').classList.remove('hide');$('cert').classList.add('hide');$('cCtrl').classList.add('hide');drawQ();});
+const drawQ=()=>{const q=Q[qi];$('qNum').textContent=`السؤال ${qi+1} من ${Q.length}`;$('qText').textContent=q[0];$('qFb').textContent='';
+ $('qBar').style.width=(qi/Q.length*100)+'%';$('qNext').disabled=true;$('qNext').textContent=qi===Q.length-1?'عرض الشهادة':'التالي';
+ $('qOpts').innerHTML=q[1].map((o,i)=>`<button data-i="${i}">${o}</button>`).join('');};
+$('qOpts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!$('qNext').disabled)return;const q=Q[qi],i=+b.dataset.i;
+ ans[qi]=i===q[2]?1:0;if(i===q[2]){qs++;b.classList.add('ok');$('qFb').textContent='إجابة صحيحة! 🌟'}else{b.classList.add('no');$('qOpts').children[q[2]].classList.add('ok');$('qFb').textContent='الإجابة الصحيحة باللون الأخضر.'}
+ $('qNext').disabled=false;});
+$('qNext').onclick=()=>{if(qi<Q.length-1){qi++;drawQ();return}
+ $('qBar').style.width='100%';$('qArea').classList.add('hide');$('reg').classList.remove('hide');
+ $('cName').textContent=who.n;
+ const f=isF(who.r);$('cBody').textContent=`(${who.r}) تقديرًا ${f?'لمشاركتها':'لمشاركته'} المميزة في برنامج اليوم العالمي للأشخاص ذوي الإعاقة، ${f?'وقد حصلت':'وقد حصل'} على ${qs} من ${Q.length} في المسابقة.`;
+ saveResp({name:who.n,role:who.r,cls:who.c,score:qs,total:Q.length,ans:ans.slice(),t:Date.now()});
+ $('cert').classList.remove('hide');$('cCtrl').classList.remove('hide');$('cert').scrollIntoView({block:'center'});};
+$('again').onclick=()=>{$('cert').classList.add('hide');$('cCtrl').classList.add('hide');$('qName').focus();$('reg').scrollIntoView({block:'center'})};
+/* حفظ الاستجابات ولوحة المسؤول */
+const isF=r=>r!=='طالب'&&r!=='ولي أمر';
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let chain=Promise.resolve(),remote=[];
+const LK='idpd-local-responses';
+const local=()=>{try{return JSON.parse(localStorage.getItem(LK)||'[]')}catch(e){return []}};
+const saveLocal=r=>{try{const a=local();a.push(r);localStorage.setItem(LK,JSON.stringify(a))}catch(e){}};
+let PW='';const API='/api/responses';
+window.saveResp=r=>{chain=chain.then(async()=>{try{const x=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(r)});if(!x.ok)throw 0;if(unlocked)pull()}catch(e){saveLocal(r);render()}})};
+const clean=l=>(Array.isArray(l)?l:[]).filter(r=>r&&typeof r==='object').map(r=>({name:String(r.name??''),role:String(r.role??''),cls:String(r.cls??''),score:+r.score||0,total:+r.total||Q.length,ans:Array.isArray(r.ans)?r.ans:[],t:+r.t||0}));
+async function pull(){try{const x=await fetch(API,{headers:{'x-admin-password':PW}});if(!x.ok)throw 0;remote=clean((await x.json()).items);$('aNote').textContent='';render()}catch(e){$('aNote').textContent='تعذّر تحديث السجل الآن، وقد تكون النتائج غير محدّثة.'}}
+const all=()=>remote.concat(local().map(x=>({...x,loc:1}))).sort((a,b)=>b.t-a.t);
+const fmt=t=>{const d=new Date(t);return d.toLocaleDateString('ar-SA',{day:'numeric',month:'short'})+' '+d.toLocaleTimeString('ar-SA',{hour:'numeric',minute:'2-digit'})};
+const bars=(el,items)=>{el.innerHTML=items.length?items.map(([k,v,max,lab])=>`<div class="row"><span>${esc(k)}</span><span class="bar"><i style="width:${max?Math.round(v/max*100):0}%"></i></span><span class="v">${esc(lab)}</span></div>`).join(''):'<p class="note">لا توجد بيانات بعد.</p>'};
+function render(){
+ if($('aBody').classList.contains('hide'))return;
+ const A=all();$('tN').textContent=A.length;
+ $('tAvg').textContent=A.length?(A.reduce((x,r)=>x+r.score,0)/A.length).toFixed(1)+' من '+Q.length:'—';
+ $('tFull').textContent=A.filter(r=>r.score===r.total).length;
+ $('tSt').textContent=A.filter(r=>/طالب/.test(r.role)).length;
+ const by={};A.forEach(r=>by[r.role]=(by[r.role]||0)+1);const mx=Math.max(1,...Object.values(by));
+ bars($('pRole'),Object.entries(by).sort((a,b)=>b[1]-a[1]).map(([k,v])=>[k,v,mx,v]));
+ bars($('pQ'),A.length?Q.map((q,i)=>{const w=A.filter(r=>Array.isArray(r.ans)&&r.ans[i]!=null),c=w.filter(r=>r.ans[i]===1).length,pc=w.length?Math.round(c/w.length*100):0;return ['س'+(i+1)+': '+q[0].slice(0,22)+'…',pc,100,pc+'٪']}):[]);
+ const fill=(sel,vals,first)=>{const cur=sel.value;sel.innerHTML=`<option value="">${first}</option>`+[...new Set(vals)].filter(Boolean).map(v=>`<option>${esc(v)}</option>`).join('');sel.value=cur};
+ fill($('aRole'),A.map(r=>r.role),'كل الصفات');fill($('aCls'),A.map(r=>r.cls),'كل الصفوف');
+ const q=$('aSearch').value.trim(),fr=$('aRole').value,fc=$('aCls').value;
+ const V=A.filter(r=>(!q||String(r.name).includes(q))&&(!fr||r.role===fr)&&(!fc||r.cls===fc));
+ $('aRows').innerHTML=V.length?V.map(r=>`<tr><td data-l="الاسم">${esc(r.name)}</td><td data-l="الصفة">${esc(r.role)}</td><td data-l="الصف">${esc(r.cls||'—')}</td><td data-l="الدرجة" class="n">${esc(r.score)} / ${esc(r.total)}</td><td data-l="الوقت" class="n">${esc(fmt(r.t))}${r.loc?' ·  هذا الجهاز':''}</td></tr>`).join(''):`<tr><td colspan="5" style="text-align:center;color:var(--mut)">${A.length?'لا توجد نتائج مطابقة.':'لم يشارك أحد بعد. ستظهر النتائج هنا فور انتهاء أول مشارك من المسابقة.'}</td></tr>`;
+}
+['aSearch','aRole','aCls'].forEach(id=>$(id).addEventListener('input',render));
+$('aCopy').onclick=async()=>{const t=['الاسم\tالصفة\tالصف\tالدرجة\tالوقت',...all().map(r=>[r.name,r.role,r.cls||'',r.score+'/'+r.total,fmt(r.t)].join('\t'))].join('\n');
+ try{await navigator.clipboard.writeText(t);$('aCopy').textContent='تم النسخ ✓'}catch(e){$('aCopy').textContent='تعذّر النسخ'}setTimeout(()=>$('aCopy').textContent='نسخ الجدول',2000)};
+const btn='<button id="aClr" style="background:var(--pink)">مسح السجل</button>';
+function clr(){const w=$('aClrWrap');w.innerHTML='<span class="confirm">مسح كل النتائج؟ <button id="y1" style="background:var(--pink);min-height:38px;padding:6px 16px">نعم</button><button id="n1" style="min-height:38px;padding:6px 16px;background:var(--card);color:var(--ink)">إلغاء</button></span>';
+ const back=()=>{w.innerHTML=btn;$('aClr').onclick=clr};
+ $('n1').onclick=back;
+ $('y1').onclick=async()=>{try{localStorage.removeItem(LK)}catch(e){}
+  try{await fetch(API,{method:'DELETE',headers:{'x-admin-password':PW}})}catch(e){}remote=[];
+  back();render()};}
+$('aClr').onclick=clr;
+let unlocked=false,ready=false,pend='';
+const PWH='1b6dfd9d821dfccf9ad1449e6be27d6052990f75db51a47bf70936c19923a102';
+const sha=async t=>{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')};
+const reveal=()=>{unlocked=true;$('admin').classList.remove('hide');$('aLock').classList.add('hide');$('aBody').classList.remove('hide');$('aNote').textContent=pend;render();$('admin').scrollIntoView()};
+$('admOpen').onclick=()=>{if(unlocked){$('admin').scrollIntoView();return}$('pw').classList.remove('hide');$('pwErr').textContent='';$('pwIn').value='';$('pwIn').focus()};
+$('pwX').onclick=()=>$('pw').classList.add('hide');
+$('pwForm').addEventListener('submit',async e=>{e.preventDefault();const v=$('pwIn').value.trim();let st=0,data=null;
+ try{const x=await fetch(API,{headers:{'x-admin-password':v}});st=x.status;if(x.ok)data=await x.json()}catch(er){}
+ if(st===401){$('pwErr').textContent='كلمة المرور غير صحيحة.';$('pwIn').select();return}
+ if(data){PW=v;remote=clean(data.items);pend='';$('pw').classList.add('hide');reveal();setInterval(pull,20000);return}
+ let ok=false;try{ok=(await sha(v))===PWH}catch(er){}
+ if(!ok){$('pwErr').textContent='كلمة المرور غير صحيحة.';$('pwIn').select();return}
+ pend='الخادم غير متصل بقاعدة البيانات، لذلك تظهر نتائج هذا الجهاز فقط.';$('pw').classList.add('hide');reveal();});
+
+const showAdmin=(msg)=>{pend=msg||'';ready=true;if(!unlocked)return;$('admin').classList.remove('hide');$('aLock').classList.add('hide');$('aBody').classList.remove('hide');$('aNote').textContent=msg||'';render()};
+}
+</script>
+</body>
+</html>
